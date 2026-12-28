@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 264｜Sketchbook Doodle: turns a photo into a distilled visual memory rather than a hand-drawn copy — a low-finish, emotionally dense naive line drawing with lo-fi doodle and raw sketchbook energy, childlike observation, loose perspective and imperfect proportions, the subject small, simplified or partly missing, coloured pencil, wax pastel, graphite and dry-brush texture on textured paper with wobbly, broken, re-corrected lines, bright clear colours from the photo (sky blue, lake teal, fresh green, warm yellow, coral orange, peach pink) over plenty of warm white, and a few small diary-like words in a slightly unsteady hand. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-264 or asks for naive doodle, lo-fi sketchbook or childlike line drawing from a photo.",
-  "short_description": "手稿涂鸦：把照片主体收成低完成度的天真线稿，像私人速写本里的一页",
+  "short_description": "斜扫蜡笔色·低完成度速写·私人涂鸦簿：把照片主体收成低完成度的天真线稿，像私人速写本里的一页",
   "zh-CN": {
-    "name": "手稿涂鸦",
+    "name": "斜扫蜡笔色·低完成度速写·私人涂鸦簿",
+    "old_name": "手稿涂鸦",
+    "open": "纸面毛糙糙的，蜡笔轻轻蹭几道就收了手，画完也没填满，角落里还歪着几行手写小字。",
+    "points": [
+      {
+        "title": "半空飘着几片落叶",
+        "text": "长椅上的背包那张，右上角写着「带上简单的东西」。画里借了包顶浅棕皮提手的颜色，提亮成橘黄画成落叶，散在半空和长椅上，把树枝、背包和保温杯都连了起来。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "一颗小爱心当路标",
+        "text": "趴睡的金毛那张，鼻头和闭着的眼涂得最黑，身上的蜡笔却轻得快没了。耳边浮着一颗橙色小爱心，上头就是手写字。狗和字隔着一片空纸，这颗心正好替它们搭了座桥。",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "越安静的东西，越要画得没力气。蜡笔蹭几道就停，线断了也不接，手一松，画里的狗也跟着犯困。写提示词时点明「低完成度」，模型才舍得停手。",
+    "trick_prompt": "暖白粗纹纸大留白，低完成度彩铅蜡笔速写；提亮原图最亮色相，不均匀干擦配抖动断续铅笔线，角落加歪斜手写短句。",
+    "when": "日常随手拍的安静小景：打盹的猫狗、桌上的白杯子、路边的空候车亭。",
     "tagline": "把照片收成私人速写本里的一页天真线稿：画得不完整，但情绪很满。",
     "look": "这不是照片的手绘版，而是一段被提炼过的视觉记忆：主体可以缩小、简化、弱化，甚至缺掉一部分，背景几乎全退掉。线稿是天真的、低完成度的，透视不准、比例不完美，像儿童画那样观察；线条松，有抖动、断裂和重复修正。用彩铅、蜡笔、铅笔和干刷画在有纹理的纸上，看得见纸纤维和蜡笔颗粒。颜色比原照更亮更清：天空蓝、湖水青、嫩绿、暖黄、珊瑚橙、桃粉，大片暖白纸面，一点暖橙或金黄像阳光。旁边有几个小字，像日记旁白，手写感略不稳。",
     "traits": ["手稿涂鸦", "低完成度", "天真线稿", "情绪密度", "私人速写", "明亮清透"],
