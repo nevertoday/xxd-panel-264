@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 264｜Sketchbook Doodle
+# XXD Panel 264｜Diagonal Crayon Strokes · Unfinished Sketch · Doodle Book
 
 **Turns your photo into a naïve line drawing on a private sketchbook page: unfinished, but full of feeling.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The paper feels rough and textured, and the crayon stops after just a few light swipes. Nothing gets filled all the way in, and a few crooked little handwritten lines sit in the corner.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="A few leaves in midair"><br><strong>A few leaves in midair</strong><br>In the one with the backpack on a bench, the top right corner starts with “带上简单的东西” (“bring simple things”). The drawing borrows the colour of the light brown leather handle on top of the pack, brightening it into orange-yellow for the leaves. They hang scattered in midair and across the bench, tying the branches, the backpack, and the thermos together.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-01.png" alt="A little heart signpost"><br><strong>A little heart signpost</strong><br>In the one with the sleeping golden retriever, the nose and closed eyes get the darkest shading, while the crayon on the body is so light it nearly disappears. A small orange heart floats by the dog's ear, right under the handwritten words. There is an empty patch of paper between the dog and the text, and that heart builds a bridge across it.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The quieter the subject, the softer your touch should be. Put down a few crayon strokes and stop, and let broken lines stay broken. Once your hand loosens up, the dog on the page gets sleepy too. Spell out “unfinished” in your prompt, or the model will not know when to stop.
+
+Copy this line:
+
+> Warm white textured paper with wide negative space, an unfinished sketch with coloured pencil texture and wax pastel grain. Brighten the photo's brightest hue, pair uneven dry-rubbed pigment with shaky, broken pencil lines, and add a short, crooked handwritten phrase in the corner.
+
+**When to use it:** Quiet everyday snapshots: a napping cat or dog, a white mug on a table, an empty bus shelter by the road.
+
+**Formerly:** Sketchbook Doodle<br>**Keywords:** Sketchbook doodle · Low finish · Naïve line drawing · Emotional density · Private sketch · Bright and clear
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 264 prompt.
 
-- **What it looks like:** This is not a hand-drawn copy of the photo but a distilled visual memory: the subject may be shrunk, simplified, faded or even partly missing, and the background almost entirely falls away. The line work is naïve and low-finish, with loose perspective and imperfect proportions, observed the way a child might; lines are loose, with wobbles, breaks and repeated corrections. It is drawn in coloured pencil, wax pastel, graphite and dry brush on textured paper, with paper fibres and crayon grain visible. Colours are brighter and clearer than the original: sky blue, lake teal, fresh green, warm yellow, coral orange, peach pink, with plenty of warm white paper and a touch of warm orange or gold like sunlight. A few small words sit nearby like a diary aside, in a slightly unsteady hand.
-- **Keywords:** Sketchbook doodle · Low finish · Naïve line drawing · Emotional density · Private sketch · Bright and clear
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

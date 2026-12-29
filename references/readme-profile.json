@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 264｜Sketchbook Doodle: turns a photo into a distilled visual memory rather than a hand-drawn copy — a low-finish, emotionally dense naive line drawing with lo-fi doodle and raw sketchbook energy, childlike observation, loose perspective and imperfect proportions, the subject small, simplified or partly missing, coloured pencil, wax pastel, graphite and dry-brush texture on textured paper with wobbly, broken, re-corrected lines, bright clear colours from the photo (sky blue, lake teal, fresh green, warm yellow, coral orange, peach pink) over plenty of warm white, and a few small diary-like words in a slightly unsteady hand. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-264 or asks for naive doodle, lo-fi sketchbook or childlike line drawing from a photo.",
+  "skill_description": "XXD Panel 264｜Diagonal Crayon Strokes · Unfinished Sketch · Doodle Book: turns a photo into a distilled visual memory rather than a hand-drawn copy — a low-finish, emotionally dense naive line drawing with lo-fi doodle and raw sketchbook energy, childlike observation, loose perspective and imperfect proportions, the subject small, simplified or partly missing, coloured pencil, wax pastel, graphite and dry-brush texture on textured paper with wobbly, broken, re-corrected lines, bright clear colours from the photo (sky blue, lake teal, fresh green, warm yellow, coral orange, peach pink) over plenty of warm white, and a few small diary-like words in a slightly unsteady hand. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-264 or asks for naive doodle, lo-fi sketchbook or childlike line drawing from a photo. Formerly Sketchbook Doodle.",
   "short_description": "斜扫蜡笔色·低完成度速写·私人涂鸦簿：把照片主体收成低完成度的天真线稿，像私人速写本里的一页",
   "zh-CN": {
     "name": "斜扫蜡笔色·低完成度速写·私人涂鸦簿",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Sketchbook Doodle",
+    "name": "Diagonal Crayon Strokes · Unfinished Sketch · Doodle Book",
+    "old_name": "Sketchbook Doodle",
+    "open": "The paper feels rough and textured, and the crayon stops after just a few light swipes. Nothing gets filled all the way in, and a few crooked little handwritten lines sit in the corner.",
+    "points": [
+      {
+        "title": "A few leaves in midair",
+        "text": "In the one with the backpack on a bench, the top right corner starts with “带上简单的东西” (“bring simple things”). The drawing borrows the colour of the light brown leather handle on top of the pack, brightening it into orange-yellow for the leaves. They hang scattered in midair and across the bench, tying the branches, the backpack, and the thermos together.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "A little heart signpost",
+        "text": "In the one with the sleeping golden retriever, the nose and closed eyes get the darkest shading, while the crayon on the body is so light it nearly disappears. A small orange heart floats by the dog's ear, right under the handwritten words. There is an empty patch of paper between the dog and the text, and that heart builds a bridge across it.",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "The quieter the subject, the softer your touch should be. Put down a few crayon strokes and stop, and let broken lines stay broken. Once your hand loosens up, the dog on the page gets sleepy too. Spell out “unfinished” in your prompt, or the model will not know when to stop.",
+    "trick_prompt": "Warm white textured paper with wide negative space, an unfinished sketch with coloured pencil texture and wax pastel grain. Brighten the photo's brightest hue, pair uneven dry-rubbed pigment with shaky, broken pencil lines, and add a short, crooked handwritten phrase in the corner.",
+    "when": "Quiet everyday snapshots: a napping cat or dog, a white mug on a table, an empty bus shelter by the road.",
     "tagline": "Turns your photo into a naïve line drawing on a private sketchbook page: unfinished, but full of feeling.",
     "look": "This is not a hand-drawn copy of the photo but a distilled visual memory: the subject may be shrunk, simplified, faded or even partly missing, and the background almost entirely falls away. The line work is naïve and low-finish, with loose perspective and imperfect proportions, observed the way a child might; lines are loose, with wobbles, breaks and repeated corrections. It is drawn in coloured pencil, wax pastel, graphite and dry brush on textured paper, with paper fibres and crayon grain visible. Colours are brighter and clearer than the original: sky blue, lake teal, fresh green, warm yellow, coral orange, peach pink, with plenty of warm white paper and a touch of warm orange or gold like sunlight. A few small words sit nearby like a diary aside, in a slightly unsteady hand.",
     "traits": ["Sketchbook doodle", "Low finish", "Naïve line drawing", "Emotional density", "Private sketch", "Bright and clear"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "手稿の落書き",
-    "tagline": "写真を、個人のスケッチブックの一ページに描いた素朴な線画にします。描きかけでも、気持ちはたっぷり。",
+    "name": "かすれクレヨン・ラフスケッチ・自分だけの落書き帳",
+    "old_name": "手稿の落書き",
+    "open": "ざらっとした紙に、クレヨンをさっとこすっただけで止めています。最後まで塗りつぶさず、隅には少し傾いた小さな手書き文字が並んでいます。",
+    "points": [
+      {
+        "title": "宙に舞う数枚の落ち葉",
+        "text": "ベンチに置いたリュックの1枚です。右上には「带上简单的东西」（シンプルなものを持って）と書かれています。リュックの上についている薄茶色の革の持ち手から色を借り、明るいオレンジイエローにして落ち葉を描きました。宙とベンチに散らした落ち葉が、枝とリュック、保温ボトルをつないでいます。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "道しるべの小さなハート",
+        "text": "うつ伏せで眠るゴールデンレトリバーの1枚です。鼻先と閉じた目がいちばん黒く塗られていて、体のクレヨンは消えそうなほど軽くしか乗っていません。耳のそばには小さなオレンジ色のハートがひとつ浮かび、そのすぐ上が手書きの文字です。犬と文字のあいだには広い余白がありますが、このハートがちょうど橋渡しをしています。",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "静かなものほど、力を抜いて描くのがコツです。クレヨンを数回こすって止め、途切れた線もあえてつなぎません。描き手の力が抜けると、絵の中の犬まで眠たそうに見えてきます。プロンプトで「未完成感」を指定しておくと、モデルも描き込みすぎず、いいところで手を止めてくれます。",
+    "trick_prompt": "目の粗い、温かみのある白い紙に広い余白、未完成感のある色鉛筆とクレヨンのラフスケッチ。元写真でいちばん明るい色をさらに明るく引き出し、ムラのあるかすれ塗りと、揺れて途切れる鉛筆線を組み合わせ、隅に少し傾いた手書きの短い言葉を添える。",
+    "when": "日常でふと撮った静かな小さな風景。うたた寝する猫や犬、テーブルの上の白いカップ、道端の誰もいないバス停。",
+    "tagline": "写真を、描きかけでも気持ちがたっぷり詰まった素朴な線画として、自分だけのスケッチブックの1ページに収めます。",
     "look": "写真を手描きで写したものではなく、絞り込んだ視覚の記憶です。主役は小さくしても、簡略化しても、薄くしても、一部が欠けてもよく、背景はほとんど消えます。線画は素朴で完成度が低く、遠近は不正確、比率も不完全で、子どもの絵のような見方をします。線はゆるく、揺れ、途切れ、何度も描き直されます。色鉛筆、クレヨン、鉛筆、ドライブラシで目の粗い紙に描き、紙の繊維やクレヨンの粒子が見えます。色は元の写真より明るく澄んでいます：空色、湖の青緑、若葉の緑、暖かな黄色、コーラルオレンジ、ピーチピンク。温かな白い紙をたっぷり残し、日差しのような暖かいオレンジや金色をひと差し。そばには日記のつぶやきのような小さな文字を、少し不安定な手書きで添えます。",
-    "traits": ["手稿の落書き", "低い完成度", "素朴な線画", "気持ちの密度", "個人のスケッチ", "明るく澄んだ色"],
+    "traits": ["ラフな落書き", "未完成感", "素朴な線画", "情緒たっぷり", "自分だけのスケッチ", "明るく澄んだ色調"],
     "good": [
       "動きや関係のある日常の瞬間：手をつなぐ二人、腹ばいで眠る犬、日なたぼっこの猫",
       "シンプルで楽しい主役：アイスクリーム、植木鉢、小さな三輪車、ハト",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "원고 낙서",
-    "tagline": "사진을 개인 스케치북 한 페이지의 천진한 선화로 바꿉니다. 덜 그렸지만 감정은 가득합니다.",
+    "name": "비스듬히 문지른 크레용 · 러프 스케치 · 개인 낙서장",
+    "old_name": "원고 낙서",
+    "open": "종이 결이 까슬까슬하게 살아 있고, 크레용으로 슬쩍 몇 번 문지르다 손을 떼 버렸어요. 다 채우지도 않았는데, 구석에는 비뚤어진 손글씨 몇 줄이 적혀 있어요.",
+    "points": [
+      {
+        "title": "허공에 흩날리는 낙엽 몇 장",
+        "text": "벤치 위 백팩 그림을 보면 오른쪽 위에 '带上简单的东西', 간단한 것만 챙기라는 뜻의 문구가 적혀 있어요. 가방 위 연갈색 가죽 손잡이 색을 빌려 와 노란빛 도는 주황색으로 밝게 끌어올렸어요. 그 색으로 낙엽을 그려 허공과 벤치 위에 흩뿌려 두니, 나뭇가지와 백팩, 보온병까지 한 화면으로 자연스럽게 이어져요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "이정표가 된 작은 하트 하나",
+        "text": "엎드려 자는 골든 리트리버 그림에서는 코끝과 감은 눈만 가장 진하게 칠했어요. 반대로 몸통의 크레용은 금방이라도 사라질 듯 아주 연해요. 귀 옆에는 작은 주황색 하트가 하나 떠 있고, 바로 그 위로 손글씨가 놓여 있어요. 강아지와 글씨 사이에 넓은 여백이 있는데, 이 하트가 둘 사이를 이어 주는 다리 역할을 해 줘요.",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "조용한 대상일수록 힘을 빼고 그려야 해요. 크레용은 몇 번 문지르다 멈추고, 끊긴 선도 억지로 잇지 않아요. 손에 힘이 풀려야 그림 속 강아지도 덩달아 나른해지거든요. 프롬프트를 쓸 때도 '러프한 스케치'라고 꼭 짚어 줘야 모델이 과하게 꾸미지 않고 제때 손을 떼요.",
+    "trick_prompt": "따뜻한 미색의 거친 종이, 넓은 여백, 러프한 색연필·크레용 스케치. 원본 사진에서 가장 밝은 색상을 한층 화사하게 살리고, 고르지 않게 문지른 건식 질감에 흔들리고 끊기는 연필선을 더한다. 구석에 비뚤어진 짧은 손글씨 문구 추가.",
+    "when": "조는 고양이나 강아지, 테이블 위 흰 컵, 길가의 빈 버스 정류장처럼 일상에서 가볍게 찍은 조용한 풍경에 잘 맞아요.",
+    "tagline": "덜 그렸지만 감정은 가득한, 개인 스케치북 한 페이지의 서툴고 순수한 선화로 사진을 옮깁니다.",
     "look": "사진을 손으로 베낀 그림이 아니라 걸러 낸 시각적 기억입니다. 주인공은 작아지거나 단순해지거나 흐려지거나 일부가 빠져도 되고, 배경은 거의 다 물러납니다. 선화는 천진하고 완성도가 낮으며, 원근은 맞지 않고 비례도 완벽하지 않아 아이의 그림처럼 바라봅니다. 선은 느슨하고 떨리고 끊기며 여러 번 고쳐 그어집니다. 색연필, 크레용, 연필, 마른 붓으로 결이 있는 종이에 그려 종이 섬유와 크레용 입자가 보입니다. 색은 원본보다 밝고 맑습니다: 하늘색, 호수 같은 청록, 연두, 따뜻한 노랑, 코랄 오렌지, 복숭아 분홍. 따뜻한 흰 종이를 넉넉히 남기고 햇살처럼 따뜻한 주황이나 금빛을 살짝 얹습니다. 옆에는 일기 속 혼잣말 같은 작은 글씨가 조금 흔들리는 손글씨로 놓입니다.",
-    "traits": ["원고 낙서", "낮은 완성도", "천진한 선화", "감정의 밀도", "개인 스케치", "밝고 맑은 색"],
+    "traits": ["스케치북 낙서", "러프한 마감", "서툴고 순수한 선화", "밀도 높은 감정", "개인 스케치", "밝고 투명함"],
     "good": [
       "동작이나 관계가 있는 일상의 순간: 손잡은 두 사람, 엎드려 자는 강아지, 볕 쬐는 고양이",
       "단순하고 재미있는 대상: 아이스크림, 화분, 작은 세발자전거, 비둘기",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "خربشة الكرّاسة",
-    "tagline": "يحوّل صورتك إلى رسم خطي فطري على صفحة من كرّاسة رسم خاصة: غير مكتمل لكنه ممتلئ بالشعور.",
+    "name": "مسحات ألوان شمع مائلة · رسم سريع غير مكتمل · دفتر خربشات خاص",
+    "old_name": "خربشة الكرّاسة",
+    "open": "الورق خشن الملمس. تترك ألوان الشمع بضع ضربات خفيفة ثم تتوقف، فلا يمتلئ الرسم كله، وفي الزاوية تميل بضعة سطور صغيرة بخط اليد.",
+    "points": [
+      {
+        "title": "بضع أوراق شجر متساقطة تطفو في الهواء",
+        "text": "في صورة حقيبة الظهر على المقعد، تحمل الزاوية اليمنى العليا عبارة «带上简单的东西»، ومعناها: احمل أشياء بسيطة. أخذ الرسم لون المقبض الجلدي البني الفاتح أعلى الحقيبة، وفتّحه إلى أصفر برتقالي ليرسم به أوراق شجر متساقطة. تتوزع الأوراق في الهواء وعلى المقعد، فتصل بين الغصن والحقيبة والقارورة الحرارية.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "قلب صغير يدلّ على الطريق",
+        "text": "في صورة كلب الغولدن ريتريفر النائم على بطنه، يبدو الأنف والعينان المغمضتان بأشد درجات السواد، بينما تخفّ ضربات الشمع على جسده حتى تكاد تختفي. قرب أذنه يطفو قلب برتقالي صغير، وفوقه مباشرةً كتابة بخط اليد. تفصل بين الكلب والكلمات مساحة ورق فارغة، فيمدّ هذا القلب جسراً بينهما.",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "كلما كان الموضوع أهدأ، كان عليك أن ترسمه بيد أخفّ. ضع بضع ضربات شمع ثم توقف، واترك الخطوط المتقطعة بلا وصل؛ فحين ترتخي اليد، يبدو الكلب في الرسم كأنه يغفو بدوره. اذكر في البرومبت عبارة «رسم غير مكتمل» حتى يتوقف النموذج عند هذا الحد.",
+    "trick_prompt": "ورق أبيض دافئ خشن الملمس مع مساحة فارغة واسعة، رسم غير مكتمل وسريع بأقلام الرصاص الملونة وألوان الشمع؛ تفتيح أزهى لون في الصورة الأصلية، فرك جاف غير متساوٍ مع خطوط رصاص مهتزة ومتقطعة، وعبارة قصيرة مائلة بخط اليد في الزاوية.",
+    "when": "مشاهد يومية هادئة تُلتقط بعفوية: قطة أو كلب يغفو، كوب أبيض على الطاولة، أو موقف حافلات فارغ على جانب الطريق.",
+    "tagline": "يحوّل الصورة إلى رسم خطي فطري على صفحة من دفتر خربشات خاص: غير مكتمل، لكنه يفيض بالمشاعر.",
     "look": "ليست نسخة مرسومة باليد من الصورة، بل ذاكرة بصرية مصفّاة: قد يصغُر العنصر أو يُبسَّط أو يخفت أو يغيب جزء منه، وتكاد الخلفية تختفي كلها. الرسم الخطي فطري قليل الإتقان، بمنظور غير دقيق ونِسب غير كاملة، يُنظر فيه إلى الأشياء كما ينظر طفل؛ والخطوط مرتخية فيها ارتعاش وانقطاع وتصحيحات متكررة. يُرسم بالأقلام الملوّنة والباستيل الشمعي وقلم الرصاص والفرشاة الجافة على ورق خشن الملمس، فتظهر ألياف الورق وحبيبات الطباشير. الألوان أكثر إشراقاً وصفاءً من الأصل: أزرق السماء، أزرق البحيرة المخضر، أخضر غضّ، أصفر دافئ، برتقالي مرجاني، وردي خوخي، مع مساحات كثيرة من الورق الأبيض الدافئ ولمسة برتقالية دافئة أو ذهبية كضوء الشمس. وبجانبه كلمات صغيرة قليلة كتعليق في يوميات، بخط يد غير ثابت قليلاً.",
-    "traits": ["خربشة الكرّاسة", "إتقان منخفض", "رسم خطي فطري", "كثافة شعورية", "رسم شخصي سريع", "ألوان مشرقة صافية"],
+    "traits": ["خربشات دفتر الرسم", "غير مكتمل", "رسم خطي فطري", "كثافة شعورية", "رسم سريع شخصي", "مشرق وصافٍ"],
     "good": [
       "لحظات يومية فيها حركة أو علاقة: شخصان يتشابكان بالأيدي، كلب نائم على بطنه، قطة في الشمس",
       "عناصر بسيطة مرحة: مثلّجات، أصيص نبات، دراجة صغيرة بثلاث عجلات، حمامة",
