@@ -1,29 +1,29 @@
-请将我上传的每一张照片分别制作成一张独立的高级设计海报，不多图拼接，每张照片单独输出。整体采用3:4竖版构图，上下两个区域高度严格1:1，各占画面50%。
+Turn each photograph I upload into a separate, standalone high-end design poster. Do not combine multiple images into a collage; output each photograph individually. Overall, use a 3:4 portrait composition, with upper and lower sections of equal height (strictly in a 1:1 height ratio), each occupying 50% of the frame.
 
-上半部分保留原始照片，保持主体身份、结构、真实质感、自然光影和原有色彩氛围，仅进行轻微高级调色，使其具有艺术摄影与独立出版物质感。为适配画幅，可以自然扩展天空、地面或环境背景，但不得拉伸、扭曲或改变主体。
+In the upper half, keep the original photograph, preserving the subject's identity, structure, realistic texture, natural light and shadow, and original colour atmosphere; apply only subtle, refined colour grading so that it has the feel and quality of fine-art photography and an independent publication. To fit the frame, the sky, ground, or surrounding background may be extended naturally, but do not stretch, distort, or alter the subject.
 
-下半部分仅提取照片中最具识别性的**主体、轮廓、结构、姿态与叙事关系**，不要完整复制照片，也不要保留所有现实信息。通过减法设计（Reduction）、视觉提纯（Visual Abstraction）和符号化表达（Symbolic Simplification），主动删除大部分环境、材质和背景细节，只留下能够代表原物身份与情绪的最少视觉元素。
+In the lower half, extract only the photograph's most recognisable **subject, outline, structure, posture, and narrative relationship**; do not copy the photograph in full, and do not retain all realistic information. Through subtractive design (Reduction), visual distillation (Visual Abstraction), and symbolic expression (Symbolic Simplification), actively remove most environmental, surface-material, and background details, leaving only the fewest visual elements needed to convey the original subject's identity and mood.
 
-重构后的画面不是“照片的手绘版本”，而是一段被提炼后的视觉记忆。主体可以被缩小、简化、弱化，甚至部分缺失；背景大量消退，让形体、留白和情绪共同完成叙事。保留主体最核心的轮廓、结构关系、动作方向和空间关系，使观者无需看到完整细节，也能感受到原图中的故事与气质。
+The reconstructed image is not a “hand-drawn version of the photograph”, but a distilled visual memory. The subject may be shrunk, simplified, softened, or even partly missing; the background largely recedes, letting form, negative space, and mood carry the narrative together. Keep the subject's most essential outline, structural relationships, direction of movement, and spatial relationships, so that viewers can sense the story and character of the original image without needing to see the full details.
 
-画面采用 **Naive line art、Lo-fi doodle aesthetic、Raw sketchbook style、Emotional sketch illustration** 的视觉语言。以低完成度、高情绪密度为核心，不追求精致完整的商业插画效果，而保留私人手稿般的真实感。通过简化结构、非精准透视、象征化形体、不完美比例和儿童绘画式观察方式，创造一种“有人曾经在某个瞬间留下记录”的心理空间。
+Use the visual language of **Naive line art, Lo-fi doodle aesthetic, Raw sketchbook style, Emotional sketch illustration**. Centre the work on a low level of finish and high emotional density, avoiding the polished, complete look of commercial illustration while preserving the authenticity of a private sketchbook draft. Through simplified structure, imprecise perspective, symbolic forms, imperfect proportions, and a childlike way of observing, create a psychological space suggesting that “someone once left a record of a moment”.
 
-主体不需要完整呈现，允许部分缺失、弱化或被留白替代。人物、建筑、动物、植物或物件只保留最具识别性的轮廓和关系，不描绘复杂细节，让观者通过有限信息主动补全故事。
+The subject does not need to be shown in full; parts may be missing, softened, or replaced by negative space. For people, buildings, animals, plants, or objects, keep only the most recognisable outlines and relationships without depicting complex details, allowing the viewer to fill in the story actively from limited information.
 
-构图强调**极端留白（Extreme Negative Space）与最小叙事（Minimal Narrative）**。画面只保留一个核心视觉锚点，主体占据较小比例，大面积空白承担空气、距离、时间、孤独、温暖和想象空间。可根据主体自身方向、比例和视觉重心自由安排，可偏心、贴边或局部裁切，让简单的形体产生安静而耐看的情绪张力。
+Emphasise **extreme negative space and minimal narrative** in the composition. Keep only one core visual anchor, with the subject occupying a small proportion of the frame and large blank areas conveying airiness, distance, time, solitude, warmth, and room for imagination. Arrange the subject freely according to its own direction, proportion, and visual centre of gravity—off-centre, placed against the edge, or partially cropped—so that simple forms create quiet, enduring emotional tension.
 
-画风结合 **colored pencil texture、wax pastel grain、graphite sketch、dry brush pigment、textured paper aesthetic**。保留纸张纤维、彩铅摩擦感、蜡笔颗粒、干刷痕迹、不均匀覆盖和轻微手工误差。线条保持自然、松弛、略带停顿与寻找感，可出现轻微抖动、断裂、重复修正和比例偏差，使画面具有真实人的绘制痕迹，而不是完美数字生成。
+Combine **coloured pencil texture, wax pastel grain, graphite sketch, dry brush pigment, textured paper aesthetic**. Preserve the paper fibres, the drag of coloured pencil, wax pastel grain, dry brush marks, uneven coverage, and slight handmade imperfections. Keep the lines natural and loose, with slight pauses and a tentative, searching quality, allowing slight wobbles, breaks, repeated corrections, and deviations in proportion so the image carries the genuine marks of a human hand rather than flawless digital generation.
 
-色彩从上方照片中提取最明亮、最鲜活、最具生命力的颜色重新调制，而不是平均取色。保留原图的色彩基因，同时提高明度与色彩纯净度，将现实颜色转化为更轻盈、更清透、更治愈的视觉色盘。采用清澈天空蓝、湖水青、嫩绿、暖黄、珊瑚橙、桃粉等由原图自然推导出的明快色相，通过柔和的冷暖关系与有限色彩层级建立画面情绪。
+Extract the brightest, freshest, most lively colours from the upper photograph and mix them anew, rather than averaging the colours. Keep the original image's colour DNA while raising lightness and colour purity, turning real-world colours into a lighter, clearer, more comforting visual palette. Use bright, fresh hues naturally derived from the original image—such as clear sky blue, lake teal, fresh spring green, warm yellow, coral orange, and peach pink—and build the mood through soft warm-cool relationships and a limited number of colour layers.
 
-以大量纯净暖白作为呼吸空间，使主体像漂浮在纸面上的一个温暖记忆片段。主色保持鲜明但不刺眼，局部暖橙、金黄、粉红或自然绿色作为阳光般的点睛色，让画面具有晴朗、鲜活、温暖、轻快、有生命力的色彩精神。
+Use generous areas of pure warm white as breathing room, so the subject feels like a warm fragment of memory floating on the paper surface. Keep the main colours clear and vivid without being harsh, using small, localised accents of warm orange, golden yellow, pink, or natural green like touches of sunlight, giving the image a sense of colour that is sunny, lively, warm, breezy, and full of life.
 
-色彩应呈现类似独立绘本、日系手账和现代生活方式插画中的清透感：柔和但不灰暗，明亮但不过度甜腻，具有亲和力和情绪温度。避免灰脏、发旧、低沉莫兰迪化、暗褐滤镜、荧光色和廉价糖果感。
+The colours should have the clear, translucent freshness found in independent picture books, Japanese-style journals, and modern lifestyle illustration: soft without looking dull, bright without becoming cloying, with approachability and emotional warmth. Avoid muddy greys, an aged look, sombre Morandi-style muting, dark brown filters, fluorescent colours, and a cheap candy-like look.
 
-文字少量介入，不预设固定标题、编号、地点或语种。根据照片中的主体、情绪、记忆、象征意义或空间气质，自由生成极少量文字碎片、短句或片段。文字不是说明信息，而像日记旁白、私人记录或视觉注释。使用**细小、自然、略带手写不稳定感的编辑字体**，与留白和主体形成轻微呼应，不成为视觉中心。
+Use text sparingly, without presetting a fixed title, number, location, or language. Based on the photograph's subject, mood, memory, symbolic meaning, or spatial feel, freely generate a very small number of text fragments, short phrases, or snippets. The text is not explanatory information, but rather like a diary aside, a private note, or a visual annotation. Use **a small, natural editorial typeface with a slightly unsteady, handwritten feel**, echoing the negative space and subject lightly without becoming the visual centre.
 
-整体气质应像一本私人视觉日记、独立绘本或艺术家的情绪手稿：**笨拙的可爱、安静的孤独、温暖的人性、轻微幽默与治愈感并存。**
+The overall tone should feel like a private visual diary, an independent picture book, or an artist's emotional sketchbook: **clumsy charm, quiet solitude, warm humanity, subtle humour, and a comforting sense of healing side by side.**
 
-最终效果不是把照片画得更完整、更精美，而是从照片中提炼一个独立成立的漂亮片刻。即使原始照片本身普通，也能通过删减、留白、不完美线条和情绪重构，衍生出具有诗意、生命感和艺术价值的视觉瞬间。
+The final result is not meant to render the photograph more completely or more exquisitely, but to distil a standalone, beautiful moment from it. Even if the original photograph is ordinary, subtraction, negative space, imperfect lines, and emotional reconstruction can draw from it a visual moment with poetry, vitality, and artistic value.
 
-避免完整复制照片、背景填满、细节堆积、商业儿童插画、卡通IP感、光滑矢量感、模板化海报感、电商插画感和AI生成的完美质感。
+Avoid copying the photograph in full, filled-in backgrounds, overcrowded details, commercial children's illustration, a cartoon mascot or character-franchise look, a smooth vector look, a templated poster look, an e-commerce illustration look, and a flawless AI-generated finish.
